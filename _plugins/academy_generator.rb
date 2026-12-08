@@ -32,6 +32,12 @@ module Jekyll
       shard_files.each do |f|
         do_short = File.basename(f, '.json').sub('leaf_', '')
         items = JSON.parse(File.read(f, encoding: 'utf-8'))
+        items.each do |it|
+          next unless it['dong'].to_s.start_with?('기타')
+
+          found = WooaCat.recover_dong(it['addrDetail'], it['addr'])
+          it['dong'] = found if found
+        end
         by_do[do_short] = items
         all_items.concat(items)
       end
