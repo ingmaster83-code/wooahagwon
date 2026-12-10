@@ -225,3 +225,9 @@ a.hub-chip:hover{border-color:var(--primary,#16A34A);color:var(--primary,#16A34A
 .hub-faq p{margin-top:8px;line-height:1.7;color:#374151;}
 .hub-note{font-size:.8rem;color:#6B7280;margin-top:24px;line-height:1.7;}
 @media(max-width:600px){.hub-grid{grid-template-columns:1fr;}}
+
+.hub-table-wrap{overflow-x:auto;}
+.hub-table{width:100%;border-collapse:collapse;font-size:.88rem;background:#fff;}
+.hub-table th,.hub-table td{border-bottom:1px solid var(--border,#E5E7EB);padding:8px 10px;text-align:left;vertical-align:top;}
+.hub-table th{background:#F9FAFB;white-space:nowrap;}
+.hub-table small{color:#6B7280;}
